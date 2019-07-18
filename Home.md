@@ -16,5 +16,8 @@
 * naplnit databazy z dodaneho json souboru
 * vytvorit applikaci dle mockupu
 
-Odkazy
-* https://tutorial.djangogirls.org/en/
+
+### Odkazy
+* [Django Girls Tutorial](https://tutorial.djangogirls.org/en/)
+* [Oracle Solaris 11.4 Information Library](https://docs.oracle.com/cd/E37838_01/)
+* [Python Virtual Environment](https://pypi.org/project/virtualenv/)
